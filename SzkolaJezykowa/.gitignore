@@ -1,0 +1,18 @@
+
+# Visual Studio temporary files
+.vs/
+*.user
+*.suo
+
+# Build output
+bin/
+obj/
+
+# Local SQLite database
+*.db
+*.db-shm
+*.db-wal
+
+# Temporary files
+*.tmp
+*.log
